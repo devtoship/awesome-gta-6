@@ -53,6 +53,7 @@ Maintained by the team behind [Vicedex](https://vicedex.app). Other projects are
 - [GTA 6 map size](https://vicedex.app/gta-6-map-size/) - How big Leonida is compared with GTA 5.
 - [GTA 6 Map (gta-6-map.org)](https://gta-6-map.org) - Fan-made interactive map of Leonida and Vice City.
 - [HeistMapper](https://heistmapper.com/gta-6/map/) - Interactive map with your own pins and a found tracker.
+- [GTA6 GPS](https://gta6gps.com) - Free map with 3,700+ locations in 83 categories, search, a found tracker and place guides, in 12 languages.
 - [MapGenie](https://mapgenie.io) - Interactive maps with collectible tracking across many games.
 
 ## Guides and Checklists
