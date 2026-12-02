@@ -109,6 +109,7 @@ Maintained by the team behind [Vicedex](https://vicedex.app). Other projects are
 - [Wikipedia: Grand Theft Auto VI](https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI) - Development history and sourced facts.
 - [GTA Wiki](https://gta.fandom.com/wiki/Grand_Theft_Auto_VI) - Fan wiki covering characters, places and vehicles.
 - [GTABase](https://www.gtabase.com/gta-6/) - Vehicles, weapons, characters and news.
+- [PCPortTracker](https://pcporttracker.com/) - Sourced FPS by graphics card for the unofficial GTA VI PC port forks, next to the settings each number was measured at.
 
 ## News
 
