@@ -103,6 +103,7 @@ Maintained by the team behind [Vicedex](https://vicedex.app). Other projects are
 - [GTA 6 voice actors](https://vicedex.app/gta-6-voice-actors/) - The cast.
 - [GTA 6 locations](https://vicedex.app/gta-6-locations/) - Vice City and the rest of Leonida.
 - [Vice City](https://vicedex.app/gta-6-locations/vice-city/) - The main city.
+- [GTA 6 real places (What's On Miami)](https://whatsonmiami.com/vice-city/real-places/) - The real Miami and Florida places matched to Vice City, each with the outlet that made the match, how sure it is, and how to visit.
 
 ## Wikis and Reference
 
