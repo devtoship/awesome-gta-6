@@ -64,6 +64,7 @@ Maintained by the team behind [Vicedex](https://vicedex.app). Other projects are
 - [Vicedex 100% Checklist](https://vicedex.app/gta-6-100-percent-checklist/) - Completion checklist built from what is confirmed.
 - [IGN GTA 6 Wiki](https://www.ign.com/wikis/gta-6) - Walkthrough, missions and guides.
 - [PowerPyx](https://www.powerpyx.com) - Trophy guides, collectible guides and roadmaps.
+- [VI Mapper HDR Settings Calculator](https://vimapper.com/hdr-settings) - Free browser tool that estimates starting values for max brightness, paper white, and black levels.
 
 ## Trophies and Achievements
 
