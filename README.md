@@ -54,6 +54,7 @@ Maintained by the team behind [Vicedex](https://vicedex.app). Other projects are
 - [GTA 6 Map (gta-6-map.org)](https://gta-6-map.org) - Fan-made interactive map of Leonida and Vice City.
 - [HeistMapper](https://heistmapper.com/gta-6/map/) - Interactive map with your own pins and a found tracker.
 - [MapGenie](https://mapgenie.io) - Interactive maps with collectible tracking across many games.
+- [Mappedia](https://mappedia.app/) - Original schematic Leonida map with a location index of 5 counties and 32 named places; every page shows the date it was last checked and its sources.
 
 ## Guides and Checklists
 
