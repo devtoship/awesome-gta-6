@@ -88,6 +88,7 @@ Maintained by the team behind [Vicedex](https://vicedex.app). Other projects are
 - [GTA 6 age rating](https://vicedex.app/gta-6-age-rating/) - ESRB and PEGI ratings.
 - [GTA 6 soundtrack](https://vicedex.app/gta-6-soundtrack/) - Confirmed songs and radio.
 - [GTA 6 trailers](https://vicedex.app/gta-6-trailers/) - Every official trailer.
+- [PCPortTracker — Project VIctory FPS tracker](https://pcporttracker.com/victory) - Sourced per-GPU FPS results and status for Project VIctory and other unofficial GTA VI PC compatibility layers; no game files hosted.
 
 ## iPhone and Android Apps
 
